@@ -15,6 +15,9 @@ Clone do [TabNews](https://tabnews.com.br) feito para o curso [curso.dev](https:
 ## Comandos
 
 - `npm run dev` — sobe o servidor de desenvolvimento
+- `npm run lint` — roda o ESLint (config em `eslint.config.mjs`)
+- `npm run format` — formata os arquivos com o Prettier
+- `npm run format:check` — verifica a formatação sem alterar arquivos
 
 ## Convenções
 
